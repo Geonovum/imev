@@ -1,0 +1,2335 @@
+[
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV",
+    "@type": "skos:ConceptScheme",
+	"naam": "Begrippenkader IMEV",
+    "uitleg": "Het begrippenkader externe veiligheid bevat de begrippen die voortgekomen zijn uit het opstellen van het informatiemodel externe veiligheid (IMEV)",
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrippenkader/IMEV",
+      "startdatumGeldigheid": "2026-10-20"
+    }
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied",
+    "@type": "skos:Concept",
+    "naam": "aandachtsgebied",
+    "term": "aandachtsgebied",
+    "definitie": "Een locatie waar als gevolg van een ongewoon voorval een extern veiligheidsaspect aan de orde is zoals omschreven in artikel 5.12 Bkl.",
+    "codes": [
+      "Aandachtsgebied"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#Hoofdstuk5"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/aandachtsgebied",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/brandaandachtsgebied",
+      "http://definities.geostandaarden.nl/imev/id/begrip/civielexplosieaandachtsgebied",
+      "http://definities.geostandaarden.nl/imev/id/begrip/explosieaandachtsgebiedvuurwerk",
+      "http://definities.geostandaarden.nl/imev/id/begrip/gifwolkaandachtsgebied",
+      "http://definities.geostandaarden.nl/imev/id/begrip/militairexplosieaandachtsgebied"
+    ],
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/evcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/aftappuntopslagtank",
+    "@type": "skos:Concept",
+    "naam": "aftappunt van de opslagtank",
+    "term": "aftappunt van de opslagtank",
+    "definitie": "Referentiegegevens van het aftappunt van de opslagtank.",
+    "codes": [
+      "AftappuntOpslagtank"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/aftappuntopslagtank",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/ammoniakkoelinstallatie_teberekenenafstand",
+    "@type": "skos:Concept",
+    "naam": "exploitatie van een ammoniak koelinstallatie met meer dan 1.500 kg ammoniak",
+    "term": "exploitatie van een ammoniak koelinstallatie met meer dan 1.500 kg ammoniak",
+    "definitie": "Koelinstallatie met ammoniak met een te berekenen afstand.",
+    "toelichtingen": [
+      "Het exploiteren van een koelinstallatie met meer dan 1.500 kg ammoniak met een te berekenen afstand, conform Bkl bijlage VII onder E onder 2."
+    ],
+    "codes": [
+      "AmmoniakKoelinstallatie_TeBerekenenAfstand"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/ammoniakkoelinstallatie_teberekenenafstand",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/ammoniakkoelinstallatie_vasteafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige ammoniak koelinstallatie",
+    "term": "vergunningplichtige ammoniak koelinstallatie",
+    "definitie": "Vergunningsplichtige koelinstallatie met ammoniak waarvoor een vaste afstand van toepassing is.",
+    "toelichtingen": [
+      "Het vergunningplichtig aanwezig hebben van een koelinstallatie met ammoniak waarvoor een vaste afstand geldt, conform Bkl bijlage VII onder B onder 1. "
+    ],
+    "codes": [
+      "AmmoniakKoelinstallatie_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/ammoniakkoelinstallatie_vasteafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/anderinsluitsysteem",
+    "@type": "skos:Concept",
+    "naam": "ander insluitsysteem",
+    "term": "ander insluitsysteem",
+    "definitie": "Andere systemen om één of meerdere stoffen te omsluiten.",
+    "toelichtingen": [
+      "Elke milieubelastende activiteit conform Bkl bijlage VII onder E onder 12. "
+    ],
+    "codes": [
+      "AnderInsluitsysteem"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/anderinsluitsysteem",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/badgiftig",
+    "@type": "skos:Concept",
+    "naam": "bad met giftige gevaarlijke stoffen",
+    "term": "bad met giftige gevaarlijke stoffen",
+    "definitie": "Metaalproductenindustrie: bad met giftige gevaarlijke stoffen.",
+    "toelichtingen": [
+      "Het toepassen van een bad met giftige stoffen, conform Bkl bijlage VII onder E onder 8."
+    ],
+    "codes": [
+      "BadGiftig"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/badgiftig",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/balactiviteit",
+    "@type": "skos:Concept",
+    "naam": "Bal activiteit",
+    "term": "Bal activiteit",
+    "definitie": "Activiteit zoals beschreven in het Besluit activiteiten leefomgeving.",
+    "codes": [
+      "balActiviteit"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/balactiviteit",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/basisnet",
+    "@type": "skos:Concept",
+    "naam": "basisnet",
+    "term": "basisnet",
+    "definitie": "Bij regeling van Onze Minister aangewezen wegen, hoofdspoorwegen en binnenwateren die van belang worden geacht voor het vervoer van gevaarlijke stoffen.",
+    "toelichtingen": [
+      "Artikel 13 lid 1 van de wet vervoer gevaarlijke stoffen."
+    ],
+    "codes": [
+      "Basisnet"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0007606/#HoofdstukI_Paragraaf1_Artikel1"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/basisnet",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/behandelenregelenmetenaardgas_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtig gasdrukmeetstation",
+    "term": "vergunningplichtig gasdrukmeetstation",
+    "definitie": "Vergunningplichtig behandelen, drukregelen en meten van aardgas.",
+    "toelichtingen": [
+      "Het behandelen van aardgas, het regelen van aardgasdruk of het meten van de hoeveelheid of kwaliteit van aardgas, conform Bkl bijlage VII onder E onder 7."
+    ],
+    "codes": [
+      "BehandelenRegelenMetenAardgas_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/behandelenregelenmetenaardgas_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/behandelenregelenmetenaardgas_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "meldingplichtig gasdrukmeetstation",
+    "term": "meldingplichtig gasdrukmeetstation",
+    "definitie": "Behandelen, drukregelen en meten van aardgas, niet vergunningplichtig overeenkomstig artikel 3.98 Bal.",
+    "codes": [
+      "BehandelenRegelenMetenAardgas_VasteAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041330"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/behandelenregelenmetenaardgas_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/bewaarplaats",
+    "@type": "skos:Concept",
+    "naam": "bewaarplaats vuurwerk of pyrotechnische artikelen voor theatergebruik",
+    "term": "bewaarplaats vuurwerk of pyrotechnische artikelen voor theatergebruik",
+    "definitie": "Besloten ruimte waarin vuurwerk of pyrotechnische artikelen voor theatergebruik in een transportverpakking als bedoeld in de ADR worden bewaard.",
+    "codes": [
+      "Bewaarplaats"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/bewaarplaats",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/bewerkingsruimte",
+    "@type": "skos:Concept",
+    "naam": "bewerkingsruimte van vuurwerk categorie F4",
+    "term": "bewerkingsruimte van vuurwerk categorie F4",
+    "definitie": "Bewerkingsruimte van vuurwerk categorie F4.",
+    "codes": [
+      "Bewerkingsruimte"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/bewerkingsruimte",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit",
+    "@type": "skos:Concept",
+    "naam": "Bkl activiteit",
+    "term": "Bkl activiteit",
+    "definitie": "Een activiteit, als benoemd in artikel 11.1 tot en met 11.7 van het Bkl, die op een locatie wordt uitgevoerd.",
+    "codes": [
+      "BKLActiviteit"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/bklactiviteit",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/ammoniakkoelinstallatie_teberekenenafstand",
+      "http://definities.geostandaarden.nl/imev/id/begrip/ammoniakkoelinstallatie_vasteafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/anderinsluitsysteem",
+      "http://definities.geostandaarden.nl/imev/id/begrip/badgiftig",
+      "http://definities.geostandaarden.nl/imev/id/begrip/basisnet",
+      "http://definities.geostandaarden.nl/imev/id/begrip/behandelenregelenmetenaardgas_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/behandelenregelenmetenaardgas_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/emplacement",
+      "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_teberekenenafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/grootschaligmestverwerking_vasteafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/kernenergieinrichting",
+      "http://definities.geostandaarden.nl/imev/id/begrip/mestbehandelingsinstallatie",
+      "http://definities.geostandaarden.nl/imev/id/begrip/mestvergisting",
+      "http://definities.geostandaarden.nl/imev/id/begrip/mijnbouwwerkexploiteren",
+      "http://definities.geostandaarden.nl/imev/id/begrip/mijnbouwwerkverplaatsbaar",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandbarevloeistofgeendieselbovengronds",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandbarevloeistofgeendieselondergronds",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandstofbunkerstation",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagmeststof",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_1civiel",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_3civiel",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_4civiel",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarcomplexen",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarmilitair_teberekenenafstand",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarmilitair_vasteafstand",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagoxiderendverstikkendgas",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagsevesohoeveelheidbuitensevesoinrichting",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankgas_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankpropaanpropeen_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankpropaanpropeen_vasteafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankvloeistof",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_vasteafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpaktzonder_f_cl_br_n_s_vasteafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf1f2f3t1t2",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf1f2f3t1t2_geenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf4",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opstellenvoertuigen",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opstellenvoertuigen_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/sevesoinrichting",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tanken%25C2%25ADvoertuigen%25C2%25ADwerktuigen%25C2%25ADwaterstof_vaste%25C2%25ADafstand%25C2%25ADvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankencng",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankengrootschaligvaartuig",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankenkleinschaligvaartuig",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankenlngvaartuigen_berekendeafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankenlpg",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankenstationwaterstofvoertuigen_vasteafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankenvoertuigenenwerktuigenlng_teberekenenafstandvergunningsplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankstationlngvoertuigen_teberekenenafstandvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/windturbine_teberekenenafstandgeenvergunningplicht",
+      "http://definities.geostandaarden.nl/imev/id/begrip/windturbine_teberekenenafstandvergunningplicht"
+    ],
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/evactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/brandaandachtsgebied",
+    "@type": "skos:Concept",
+    "naam": "brandaandachtsgebied",
+    "term": "brandaandachtsgebied",
+    "definitie": "Een brandaandachtsgebied is de locatie begrensd door de afstand, waar als gevolg van een ongewoon voorval dat leidt tot een plasbrand of een fakkelbrand, de warmtestraling ten hoogste 10 kW/m2 is.",
+    "uitleg": "In een brandaandachtsgebied is er kans op letsel door brand door een incident bij een milieubelastende activiteit in de omgeving. Er kunnen beperkingen gelden voor de functie van het gebied volgens het omgevingsplan. Voor meer informatie kunt u terecht bij uw gemeente.",
+    "toelichtingen": [
+      "Artikel 5.12 lid 1 Bkl"
+    ],
+    "codes": [
+      "BrandAandachtsgebied"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#Hoofdstuk5"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/brandaandachtsgebied",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/bufferbewaarplaats",
+    "@type": "skos:Concept",
+    "naam": "buffer bewaarplaats",
+    "term": "buffer bewaarplaats",
+    "definitie": "Buffer bewaarplaats voor vuurwerk.",
+    "codes": [
+      "BufferBewaarplaats"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/bufferbewaarplaats",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/buisleiding",
+    "@type": "skos:Concept",
+    "naam": "buisleiding",
+    "term": "buisleiding",
+    "definitie": "Buisleiding met gevaarlijke stoffen zoals omschreven in paragraaf 3.4.3 Bal.",
+    "codes": [
+      "Buisleiding"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/buisleiding",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/buisleidingreferentie",
+    "@type": "skos:Concept",
+    "naam": "buisleiding referentie",
+    "term": "buisleiding referentie",
+    "definitie": "Een buisleiding als referentieobject voor het bepalen van de referentiecontour.",
+    "codes": [
+      "BuisleidingReferentie"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/buisleidingreferentie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/buisleidingstelsel",
+    "@type": "skos:Concept",
+    "naam": "buisleidingstelsel",
+    "term": "buisleidingstelsel",
+    "definitie": "Een stelsel van meerdere Buisleidingen.",
+    "codes": [
+      "BuisleidingStelsel"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/buisleidingstelsel",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatieevactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/civielexplosieaandachtsgebied",
+    "@type": "skos:Concept",
+    "naam": "XXciviel explosieaandachtsgebied",
+    "term": "XXciviel explosieaandachtsgebied",
+    "definitie": "Civiel explosie aandachtsgebied in het kader van externe veiligheid.",
+    "uitleg": "In een civiel explosie aandachtsgebied is er kans op letsel door een explosie door een incident bij een milieubelastende activiteit in de omgeving. Er kunnen beperkingen gelden voor de functie van het gebied volgens het omgevingsplan. Voor meer informatie kunt u terecht bij uw gemeente.",
+    "codes": [
+      "CivielExplosieAandachtsgebied"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#Hoofdstuk5"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/civielexplosieaandachtsgebied",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/emplacement",
+    "@type": "skos:Concept",
+    "naam": "emplacement",
+    "term": "emplacement",
+    "definitie": "Spoorwegemplacement voor onder meer het uitvoeren van handelingen voor het samenstellen of splitsen van goederentreinen.",
+    "toelichtingen": [
+      "Het exploiteren van een spoorwegemplacement, bedoeld in artikel 3.295b van het Besluit activiteiten leefomgeving, voor zover het gaat om een spoorwegemplacement als bedoeld in tabel E.13 van het Bkl"
+    ],
+    "codes": [
+      "Emplacement"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/emplacement",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/evactiviteit",
+    "@type": "skos:Concept",
+    "naam": "externe veiligheidsactiviteit",
+    "term": "externe veiligheidsactiviteit",
+    "definitie": "Activiteit met externe veiligheidsrisico’s.",
+    "codes": [
+      "EVActiviteit"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/evactiviteit",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit",
+      "http://definities.geostandaarden.nl/imev/id/begrip/wegennietbasisnet"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/evcontour",
+    "@type": "skos:Concept",
+    "naam": "externe veiligheidsactiviteit contour",
+    "term": "externe veiligheidsactiviteit contour",
+    "definitie": "Contour die gebied omsluit met een extern veiligheidsrisico.",
+    "toelichtingen": [
+      "De contour wordt bepaald door de afstand vanaf de locatie van de referentieEVContour."
+    ],
+    "codes": [
+      "EVContour"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/evcontour",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied",
+      "http://definities.geostandaarden.nl/imev/id/begrip/prcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_teberekenenafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "meldingplichtige EOS te berekenen afstand",
+    "term": "meldingplichtige EOS te berekenen afstand",
+    "definitie": "Het exploiteren van een energieopslagsysteem met vloeibare of polymere lithium houdende batterijcellen, bedoeld in artikel 4.1052b van het Besluit activiteiten leefomgeving, als de activiteit niet als vergunningplichtig is aangewezen in artikel 3.35b van dat besluit voor zover op basis van artikel 4.1052f eerste lid een te berekenen afstand volgt of waarbij toepassing wordt gegeven aan artikel 4.1052f derde lid.",
+    "toelichtingen": [
+      "Het meldingplichtig exploiteren van een energieopslagsysteem met een te berekenen afstand, conform bijlage VII onder D onder 3."
+    ],
+    "codes": [
+      "ExploiterenEnergieOpslagSysteem_TeBerekenenAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/exploiterenenergieopslagsysteem_teberekenenafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige EOS te berekenen afstand",
+    "term": "vergunningplichtige EOS te berekenen afstand",
+    "definitie": "Het exploiteren van een energieopslagsysteem voor elektrische energie, bedoeld in artikel 3.35b van het Besluit activiteiten leefomgeving.",
+    "toelichtingen": [
+      "Het vergunningplichtig exploiteren van een energieopslagsysteem met een te berekenen afstand, conform bijlage VII onder E onder 14."
+    ],
+    "codes": [
+      "ExploiterenEnergieOpslagSysteem_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/exploiterenenergieopslagsysteem_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/exploiterenenergieopslagsysteem_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "meldingplichtige EOS vaste afstand",
+    "term": "meldingplichtige EOS vaste afstand",
+    "definitie": "Het exploiteren van een energieopslagsysteem met vloeibare of polymere lithium houdende batterijcellen, bedoeld in artikel 4.1052b van het Besluit activiteiten leefomgeving, als de activiteit niet als vergunningplichtig is aangewezen in artikel 3.35b van dat besluit.",
+    "toelichtingen": [
+      "Het meldingplichtig exploiteren van een energieopslagsysteem met een vaste afstand, conform bijlage VII onder A onder 13."
+    ],
+    "codes": [
+      "ExploiterenEnergieOpslagSysteem_VasteAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/exploiterenenergieopslagsysteem_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/explosieaandachtsgebiedvuurwerk",
+    "@type": "skos:Concept",
+    "naam": "explosie aandachtsgebied vuurwerk",
+    "term": "explosie aandachtsgebied vuurwerk",
+    "definitie": "Explosieaandachtsgebied vuurwerk of effectgebied voor opslag van categorie F1, F2, F3, F4 of pyrotechnische artikelen voor theatergebruik van categorie T1 of T2.",
+    "uitleg": "In een explosie aandachtsgebied vuurwerk is er kans op letsel door een explosie door een incident bij een milieubelastende activiteit in de omgeving. Er kunnen beperkingen gelden voor de functie van het gebied volgens het omgevingsplan. Voor meer informatie kunt u terecht bij uw gemeente.",
+    "toelichtingen": [
+      "In het geval van artikel 3.31 lid 1 Bkl, zoals bedoeld in bijlage VIII is dit een ExplosieAandachtsgebiedVuurwerk. In het geval van artikel 3.30 Bkl, bij minder dan 10.000 kg vuurwerk, is dit een effectgebied zoals bedoeld in artikel 4.1042 Bal."
+    ],
+    "codes": [
+      "ExplosieAandachtsgebiedVuurwerk"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVIII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/explosieaandachtsgebiedvuurwerk",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/externeveiligheidsobject",
+    "@type": "skos:Concept",
+    "naam": "externe veiligheidsobject",
+    "term": "externe veiligheidsobject",
+    "definitie": "Een object ten behoeve van het bepalen van externe veiligheidsaspecten.",
+    "codes": [
+      "ExterneVeiligheidsObject"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/externeveiligheidsobject",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/gebouwoflocatie",
+    "@type": "skos:Concept",
+    "naam": "gebouw of locatie",
+    "term": "gebouw of locatie",
+    "definitie": "Een gebouw of locatie die kan worden beïnvloed door de aanwezigheid van een EVcontour.",
+    "codes": [
+      "GebouwOfLocatie"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/gebouwoflocatie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/kwetsbaargebouw",
+      "http://definities.geostandaarden.nl/imev/id/begrip/kwetsbarelocatie"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/gifwolkaandachtsgebied",
+    "@type": "skos:Concept",
+    "naam": "gifwolkaandachtsgebied",
+    "term": "gifwolkaandachtsgebied",
+    "definitie": "Een gifwolkaandachtsgebied is de locatie begrensd door de afstand, waar als gevolg van een ongewoon voorval dat leidt tot een gifwolk, personen in een gebouw overlijden door blootstelling aan ten hoogste de bij ministeriële regeling vastgestelde concentratie van een gevaarlijke stof gedurende een daarbij aangegeven periode.",
+    "uitleg": "In een gifwolkaandachtsgebied is er kans op letsel door een gifwolk door een incident bij een milieubelastende activiteit in de omgeving. Er kunnen beperkingen gelden voor het gebruik van het gebied volgens het omgevingsplan. Voor meer informatie kunt u terecht bij uw gemeente.",
+    "toelichtingen": [
+      "Artikel 5.12 Lid 3 Bkl"
+    ],
+    "codes": [
+      "GifwolkAandachtsgebied"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/gifwolkaandachtsgebied",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/grootschaligmestverwerking_vasteafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "grootschalige mestverwerking",
+    "term": "grootschalige mestverwerking",
+    "definitie": "Het exploiteren van een andere milieubelastende installatie voor het behandelen van meer dan 25.000 m3 dierlijke meststoffen per jaar op een andere locatie dan de locatie van productie, bedoeld in artikel 3.90, eerste lid, van het Besluit activiteiten leefomgeving.",
+    "codes": [
+      "GrootschaligMestverwerking_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/grootschaligmestverwerking_vasteafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/kernenergieinrichting",
+    "@type": "skos:Concept",
+    "naam": "kernenergieinrichting",
+    "term": "kernenergieinrichting",
+    "definitie": "Kernenergieinrichting als bedoeld in art.10.5 lid 2 Bkl.",
+    "toelichtingen": [
+      "Verder toelichting zie artikel 15 onder b van de Kernenergiewet"
+    ],
+    "codes": [
+      "KernenergieInrichting"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/kernenergieinrichting",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/kwetsbaargebouw",
+    "@type": "skos:Concept",
+    "naam": "kwetsbaar gebouw",
+    "term": "kwetsbaar gebouw",
+    "definitie": "Een kwetsbaar gebouw in relatie tot externe veiligheidsrisico's gerelateerd aan gebruiksfuncties zoals aangegeven in bijlage VI van het Bkl.",
+    "codes": [
+      "KwetsbaarGebouw"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVI"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/kwetsbaargebouw",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/gebouwoflocatie"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/kwetsbarelocatie",
+    "@type": "skos:Concept",
+    "naam": "kwetsbare locatie",
+    "term": "kwetsbare locatie",
+    "definitie": "Een kwetsbare locatie in relatie tot externe veiligheidsrisico's zoals aangegeven in bijlage VI van het Bkl.",
+    "codes": [
+      "KwetsbareLocatie"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVI"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/kwetsbarelocatie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/gebouwoflocatie"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/leiding",
+    "@type": "skos:Concept",
+    "naam": "leiding",
+    "term": "leiding",
+    "definitie": "Leiding waardoor gevaarlijke stoffen worden vervoerd.",
+    "codes": [
+      "Leiding"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/leiding",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/locatieactiviteit",
+    "@type": "skos:Concept",
+    "naam": "locatieactiviteit",
+    "term": "locatieactiviteit",
+    "definitie": "Locatie van een organisatie waar een activiteit met externe veiligheidsrisico's wordt verricht.",
+    "toelichtingen": [
+      "Een organisatie kan een bedrijf of andere rechtspersoon zijn."
+    ],
+    "codes": [
+      "LocatieActiviteit"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/locatieactiviteit",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatieevactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/locatiebasisnet",
+    "@type": "skos:Concept",
+    "naam": "locatie van het basisnet",
+    "term": "locatie van het basisnet",
+    "definitie": "Geheel van locaties voor het vervoer van gevaarlijke stoffen over het basisnet.",
+    "codes": [
+      "LocatieBasisnet"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/locatiebasisnet",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatieevactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/locatieevactiviteit",
+    "@type": "skos:Concept",
+    "naam": "locatie van de externe veiligheidsactiviteit",
+    "term": "locatie van de externe veiligheidsactiviteit",
+    "definitie": "Locatie waar een activiteit met externe veiligheidsrisico’s wordt verricht.",
+    "toelichtingen": [
+      "Een definitie van locatie is gegeven in de toelichting op de omgevingsregeling staatscourant 2019, 56288, hoofdstuk 5.1, aanwijzing en geometrische begrenzing. Een door geometrische bepaling begrensd deel van het grondgebied van een gemeente, waterschap, provincie of van Nedeland."
+    ],
+    "codes": [
+      "LocatieEVActiviteit"
+    ],
+    "bronnen": [
+      "https://zoek.officielebekendmakingen.nl/stcrt-2019-56288.html"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/locatieevactiviteit",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/buisleidingstelsel",
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatieactiviteit",
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatiebasisnet",
+      "http://definities.geostandaarden.nl/imev/id/begrip/wegen"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/mestbehandelingsinstallatie",
+    "@type": "skos:Concept",
+    "naam": "mestbehandelingsinstallatie",
+    "term": "mestbehandelingsinstallatie",
+    "definitie": "Het vergisten van dierlijke meststoffen in combinatie met afvalstoffen, bedoeld in artikel 3.226, eerste lid, onder b, van het Besluit activiteiten leefomgeving of het vergisten van plantaardig materiaal, bedoeld in artikel 3.226, eerste lid, onder c, van dat besluit.",
+    "codes": [
+      "MestbehandelingsInstallatie_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/mestbehandelingsinstallatie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/mestvergisting",
+    "@type": "skos:Concept",
+    "naam": "mestvergisting",
+    "term": "mestvergisting",
+    "definitie": "Het vergisten van dierlijke meststoffen in een installatie conform Bkl bijlage VII onder A onder 6.",
+    "codes": [
+      "Mestvergisting"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/mestvergisting",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/mijnbouwwerkexploiteren",
+    "@type": "skos:Concept",
+    "naam": "een mijnbouwwerk exploiteren",
+    "term": "een mijnbouwwerk exploiteren",
+    "definitie": "Het aanleggen en exploiteren van een mijnbouwwerk.",
+    "toelichtingen": [
+      "Het aanleggen en exploiteren van een mijnbouwwerk voor het opsporen of winnen van delfstoffen of voor het opslaan van stoffen, conform Bkl bijlage VII onder E onder 11."
+    ],
+    "codes": [
+      "MijnbouwwerkExploiteren"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/mijnbouwwerkexploiteren",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/mijnbouwwerkverplaatsbaar",
+    "@type": "skos:Concept",
+    "naam": "verplaatsbaar mijnbouwwerk",
+    "term": "verplaatsbaar mijnbouwwerk",
+    "definitie": "Een verplaatsbaar mijnbouwwerk.",
+    "toelichtingen": [
+      "Als bedoeld in VII E 11_2 Mijnbouwwerk (verplaatsbaar), van het Bkl."
+    ],
+    "codes": [
+      "MijnbouwwerkVerplaatsbaar"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/mijnbouwwerkverplaatsbaar",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/militairexplosieaandachtsgebied",
+    "@type": "skos:Concept",
+    "naam": "militair explosie aandachtsgebied",
+    "term": "militair explosie aandachtsgebied",
+    "definitie": "Aandachtsgebied in het kader van externe veiligheid.",
+    "uitleg": "In een militair explosie aandachtsgebied is er kans op letsel door een explosie door een incident bij een milieubelastende activiteit in de omgeving. Er kunnen beperkingen gelden voor de functie van het gebied volgens het omgevingsplan. Voor meer informatie kunt u terecht bij uw gemeente.",
+    "toelichtingen": [
+      "Militair Explosie Aandachtsgebied zoals bedoeld in Bkl artikel 5.32"
+    ],
+    "codes": [
+      "MilitairExplosieAandachtsgebied"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/militairexplosieaandachtsgebied",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aandachtsgebied"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandbarevloeistofgeendieselbovengronds",
+    "@type": "skos:Concept",
+    "naam": "bovengrondse opslag van brandbare vloeistoffen die geen diesel zijn",
+    "term": "bovengrondse opslag van brandbare vloeistoffen die geen diesel zijn",
+    "definitie": "Opslaan van brandbare vloeistoffen anders dan diesel in bovengrondse opslagtanks.",
+    "toelichtingen": [
+      "Het bovengronds opslaan van vloeibare gevaarlijke stoffen van ADR-klasse 3, conform Bkl bijlage VII onder A onder 9."
+    ],
+    "codes": [
+      "OpslagBrandbareVloeistofGeenDieselBovengronds"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagbrandbarevloeistofgeendieselbovengronds",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandbarevloeistofgeendieselondergronds",
+    "@type": "skos:Concept",
+    "naam": "ondergrondse opslag van brandbare vloeistoffen die geen diesel zijn",
+    "term": "ondergrondse opslag van brandbare vloeistoffen die geen diesel zijn",
+    "definitie": "Opslaan van brandbare vloeistoffen anders dan diesel in ondergrondse opslagtanks.",
+    "toelichtingen": [
+      "Het ondergronds opslaan van vloeibare gevaarlijke stoffen van ADR-klasse 3 in een opslagtank, conform Bkl bijlage VII onder A onder 10."
+    ],
+    "codes": [
+      "OpslagBrandbareVloeistofGeenDieselOndergronds"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagbrandbarevloeistofgeendieselondergronds",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagbrandstofbunkerstation",
+    "@type": "skos:Concept",
+    "naam": "opslag van brandstof in een bunkerstation",
+    "term": "opslag van brandstof in een bunkerstation",
+    "definitie": "Opslaan van brandstoffen in bunkerstations.",
+    "toelichtingen": [
+      "Het opslaan van vloeibare brandstoffen in een bunkerstation, conform Bkl bijlage VII onder A onder 3."
+    ],
+    "codes": [
+      "OpslagBrandstofBunkerstation"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagbrandstofbunkerstation",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "meldingplichtige opslag van energiedragers te berekenen afstand",
+    "term": "meldingplichtige opslag van energiedragers te berekenen afstand",
+    "definitie": "Het opslaan en opladen van energiedragers voor elektrische energie, bedoeld in artikel 4.1052i van het Besluit activiteiten leefomgeving, als de activiteit niet als vergunningplichtig is aangewezen in artikel 3.35e van dat besluit voor zover toepassing wordt gegeven aan artikel 4.1052m derde lid.",
+    "toelichtingen": [
+      "Het meldingplichtig opslaan van energiedragers met te berekenen afstand, conform bijlage VII onder D onder 4."
+    ],
+    "codes": [
+      "OpslagEnergiedragersElektrischeEnergie_TeBerekenenAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige opslag energiedragers te berekenen afstand",
+    "term": "vergunningplichtige opslag energiedragers te berekenen afstand",
+    "definitie": "Het opslaan en opladen van energiedragers voor elektrische energie, bedoeld in artikel 3.35e van het Besluit activiteiten leefomgeving.",
+    "toelichtingen": [
+      "Het vergunningplichtig opslaan van energiedragers met een te berekenen afstand, conform bijlage VII onder E onder 15."
+    ],
+    "codes": [
+      "OpslagEnergiedragersElektrischeEnergie_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagenergiedragerselektrischeenergie_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagenergiedragerselektrischeenergie_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "meldingplichtige opslag energiedragers vaste afstand",
+    "term": "meldingplichtige opslag energiedragers vaste afstand",
+    "definitie": "Het opslaan en opladen van energiedragers voor elektrische energie, bedoeld in artikel 4.1052i van het Besluit activiteiten leefomgeving, als de activiteit niet als vergunningplichtig is aangewezen in artikel 3.35d van dat besluit.",
+    "toelichtingen": [
+      "Het meldingplichtig opslaan van energiedragers met een vaste afstand, conform bijlage VII onder A onder 14."
+    ],
+    "codes": [
+      "OpslagEnergiedragersElektrischeEnergie_VasteAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagenergiedragerselektrischeenergie_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagmeststof",
+    "@type": "skos:Concept",
+    "naam": "opslag van meststof",
+    "term": "opslag van meststof",
+    "definitie": "Opslaan van vaste minerale anorganische meststoffen.",
+    "toelichtingen": [
+      "Het opslaan van meer dan 100.000 kg vaste minerale anorganische meststoffen, conform Bkl bijlage VII onder B onder 4."
+    ],
+    "codes": [
+      "OpslagMeststof"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagmeststof",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_1civiel",
+    "@type": "skos:Concept",
+    "naam": "opslag van ontplofbare stof klasse ADR 1.1",
+    "term": "opslag van ontplofbare stof klasse ADR 1.1",
+    "definitie": "Civiele explosieaandachtsgebieden voor opslag van stoffen van ADR-klasse 1.1.",
+    "toelichtingen": [
+      "Civiele explosieaandachtsgebieden voor opslag van stoffen van ADR-klasse 1.1 conform Bkl bijlage IX onder A."
+    ],
+    "codes": [
+      "OpslagOntplofbaarADR1.1Civiel"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageIX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaaradr1_1civiel",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_3civiel",
+    "@type": "skos:Concept",
+    "naam": "opslag van ontplofbare stof klasse ADR 1.3",
+    "term": "opslag van ontplofbare stof klasse ADR 1.3",
+    "definitie": "Opslag van stoffen van ADR-klasse 1.3.",
+    "toelichtingen": [
+      "Civiele explosieaandachtsgebieden voor opslag van stoffen van ADR-klasse 1.3 conform Bkl bijlage IX onder B."
+    ],
+    "codes": [
+      "OpslagOntplofbaarADR1.3Civiel"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageIX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaaradr1_3civiel",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaaradr1_4civiel",
+    "@type": "skos:Concept",
+    "naam": "opslag van ontplofbare stof klasse ADR 1.4",
+    "term": "opslag van ontplofbare stof klasse ADR 1.4",
+    "definitie": "Opslaan van stoffen van ADR-klasse 1.4.",
+    "toelichtingen": [
+      "Civiele explosieaandachtsgebieden voor opslag van stoffen van ADR-klasse 1.4 conform Bkl bijlage IX onder C."
+    ],
+    "codes": [
+      "OpslagOntplofbaarADR1.4Civiel"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageIX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaaradr1_4civiel",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarcomplexen",
+    "@type": "skos:Concept",
+    "naam": "complex met opslag van ontplofbare stoffen",
+    "term": "complex met opslag van ontplofbare stoffen",
+    "definitie": "Een complex met opslag van civiele explosieven met vastgestelde explosieaandachtsgebieden.",
+    "toelichtingen": [
+      "Opslag van ontplofbare stoffen conform Bkl bijlage IX onder D onder 1."
+    ],
+    "codes": [
+      "OpslagOntplofbaarComplexen"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageIX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaarcomplexen",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarmilitair_teberekenenafstand",
+    "@type": "skos:Concept",
+    "naam": "opslag en bewerken van ontplofbare stoffen en voorwerpen op militaire objecten met een te berekenen afstand",
+    "term": "opslag en bewerken van ontplofbare stoffen en voorwerpen op militaire objecten met een te berekenen afstand",
+    "definitie": "Opslaan en bewerken van ontplofbare stoffen en voorwerpen op militaire objecten met een te berekenen afstand.",
+    "toelichtingen": [
+      "Militaire opslag van ontplofbare stoffen conform Bkl bijlage X."
+    ],
+    "codes": [
+      "OpslagOntplofbaarMilitair_TeBerekenenAfstand"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaarmilitair_teberekenenafstand",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagontplofbaarmilitair_vasteafstand",
+    "@type": "skos:Concept",
+    "naam": "opslag van ontplofbare stoffen en voorwerpen op militaire objecten",
+    "term": "opslag van ontplofbare stoffen en voorwerpen op militaire objecten",
+    "definitie": "Opslaan en bewerken van ontplofbare stoffen en voorwerpen op militaire objecten met vaste afstand.",
+    "toelichtingen": [
+      "Militaire opslag van ontplofbare stoffen conform Bkl bijlage X."
+    ],
+    "codes": [
+      "OpslagOntplofbaarMilitair_VasteAfstand"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageX"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagontplofbaarmilitair_vasteafstand",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagoxiderendverstikkendgas",
+    "@type": "skos:Concept",
+    "naam": "opslag van oxiderend verstikkend gas",
+    "term": "opslag van oxiderend verstikkend gas",
+    "definitie": "Opslaan van oxiderende en verstikkende gassen in opslagtanks.",
+    "toelichtingen": [
+      "Bijlage VII A.8"
+    ],
+    "codes": [
+      "OpslagOxiderendVerstikkendGas"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagoxiderendverstikkendgas",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagreferentie",
+    "@type": "skos:Concept",
+    "naam": "opslagreferentie",
+    "term": "opslagreferentie",
+    "definitie": "Referentiegegevens voor EVcontouren van opslaglocaties.",
+    "codes": [
+      "OpslagReferentie"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagreferentie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagreferentieenergiedrager"
+    ],
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagreferentieenergiedrager",
+    "@type": "skos:Concept",
+    "naam": "opslagreferentie energiedrager",
+    "term": "opslagreferentie energiedrager",
+    "definitie": "Referentiegegevens van een opslag van energiedragers voor het vaststellen van EVcontouren.",
+    "codes": [
+      "OpslagReferentieEnergiedrager"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagreferentieenergiedrager",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagreferentie"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagsevesohoeveelheidbuitensevesoinrichting",
+    "@type": "skos:Concept",
+    "naam": "opslag van gevaarlijke stoffen buiten een sevesoinrichting",
+    "term": "opslag van gevaarlijke stoffen buiten een sevesoinrichting",
+    "definitie": "Het buiten een Seveso-inrichting opslaan van gevaarlijke stoffen als bedoeld in de Seveso-richtlijn.",
+    "toelichtingen": [
+      "Het buiten een Seveso-inrichting opslaan van gevaarlijke stoffen als bedoeld in artikel 3, tiende lid, van de Seveso-richtlijn, in een hoeveelheid van ten minste de drempelwaarde, bedoeld in bijlage I, deel 1, kolom 2 of deel 2, kolom 2, bij de Seveso-richtlijn, met inachtneming van de aantekeningen bij die bijlage, voor korte tijd en in afwachting van aansluitend vervoer naar een vooraf bekende ontvanger, bedoeld in artikel 3.286, eerste lid, aanhef en onder k, van het Besluit activiteiten leefomgeving. Conform BKL Bijlage VII onder E onder 9."
+    ],
+    "codes": [
+      "OpslagSevesoHoeveelheidBuitenSevesoInrichting"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagsevesohoeveelheidbuitensevesoinrichting",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankgas_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige gasopslagtank te berekenen afstand",
+    "term": "vergunningplichtige gasopslagtank te berekenen afstand",
+    "definitie": "Opslagtank voor gassen.",
+    "toelichtingen": [
+      "Het vergunningplichtig opslaan in een opslagtank van gassen met een te berekenen afstand, conform Bkl bijlage VII onder E onder 3. "
+    ],
+    "codes": [
+      "OpslagtankGas_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagtankgas_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankpropaanpropeen_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "niet-vergunningplichtige opslagtank voor propaan of propeen",
+    "term": "niet-vergunningplichtige opslagtank voor propaan of propeen",
+    "definitie": "Opslaan van propaan of propeen in opslagtanks zonder vergunningplicht.",
+    "toelichtingen": [
+      "Het opslaan in een opslagtank van propaan of propeen waarvoor een vaste afstand geldt, conform Bkl bijlage VII onder A onder 7."
+    ],
+    "codes": [
+      "OpslagtankPropaanPropeen_VasteAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagtankpropaanpropeen_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankpropaanpropeen_vasteafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige opslagtank voor propaan of propeen",
+    "term": "vergunningplichtige opslagtank voor propaan of propeen",
+    "definitie": "Opslagtank voor gassen propaan en propeen met vergunningplicht.",
+    "toelichtingen": [
+      "Het opslaan in een opslagtank van propaan of propeen waarvoor een vaste afstand geldt, conform Bkl bijlage VII onder B onder 2."
+    ],
+    "codes": [
+      "OpslagtankPropaanPropeen_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagtankpropaanpropeen_vasteafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagtankvloeistof",
+    "@type": "skos:Concept",
+    "naam": "opslagtank voor vloeistof",
+    "term": "opslagtank voor vloeistof",
+    "definitie": "Opslagtank voor vloeistoffen en tankcontainer of verpakking die wordt gebruikt als opslagtank voor vloeistoffen.",
+    "toelichtingen": [
+      "Een opslagtank met vloeistof conform Bkl bijlage VII onder E onder 4."
+    ],
+    "codes": [
+      "OpslagtankVloeistof"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagtankvloeistof",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige opslag van verpakte gevaarlijke stoffen met te berekenen afstand",
+    "term": "vergunningplichtige opslag van verpakte gevaarlijke stoffen met te berekenen afstand",
+    "definitie": "Opslaan van gevaarlijke stoffen in verpakking  met een te berekenen afstand en vergunningplicht.",
+    "toelichtingen": [
+      "Het vergunningplichtig opslaan van verpakte gevaarlijke stoffen met een te berekenen afstand, conform BKL bijlage VII onder E onder 5."
+    ],
+    "codes": [
+      "OpslagVerpakt_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagverpakt_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "niet-vergunningplichtige opslag van verpakte gevaarlijke stoffen",
+    "term": "niet-vergunningplichtige opslag van verpakte gevaarlijke stoffen",
+    "definitie": "Opslaan van gevaarlijke stoffen in verpakking met vaste afstand en zonder vergunningplicht.",
+    "toelichtingen": [
+      "Het opslaan van verpakte gevaarlijke stoffen waarvoor een vaste afstand geldt, conform BKL bijlage VII onder A onder 11."
+    ],
+    "codes": [
+      "OpslagVerpakt_VasteAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagverpakt_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpakt_vasteafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige opslag van verpakte gevaarlijke stoffen met een vaste afstand",
+    "term": "vergunningplichtige opslag van verpakte gevaarlijke stoffen met een vaste afstand",
+    "definitie": "Opslaan van meer dan 10.000 kg aan gevaarlijke stoffen in verpakking met vaste afstand en vergunningplicht.\n",
+    "toelichtingen": [
+      "Het vergunningplichtig opslaan van verpakte gevaarlijke stoffen waarvoor een vaste afstand geldt, conform Bkl bijlage VII onder B onder 3.1."
+    ],
+    "codes": [
+      "OpslagVerpakt_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagverpakt_vasteafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagverpaktzonder_f_cl_br_n_s_vasteafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige opslag van verpakte gevaarlijke stoffen zonder F, Cl, Br, N, S met een vaste afstand",
+    "term": "vergunningplichtige opslag van verpakte gevaarlijke stoffen zonder F, Cl, Br, N, S met een vaste afstand",
+    "definitie": "Het in een opslagplaats opslaan van 10.000 kg of meer in totaal van de gevaarlijke stoffen, bedoeld in artikel 3.27, eerste lid, van het Besluit activiteiten leefomgeving, bedoeld in artikel 3.28, aanhef en onder h, van dat besluit, voor zover het opslaan uitsluitend betrekking heeft op brandbare gevaarlijke stoffen zonder fluor-, chloor-, broom-, stikstof- of zwavelhoudende verbindingen.",
+    "toelichtingen": [
+      "Het vergunningplichtig opslaan van verpakte gevaarlijke stoffen waarvoor een vaste afstand geldt, conform Bkl bijlage VII onder B onder 3.1."
+    ],
+    "codes": [
+      "OpslagVerpaktZonder_F_Cl_Br_N_S_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagverpaktzonder_f_cl_br_n_s_vasteafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf1f2f3t1t2",
+    "@type": "skos:Concept",
+    "naam": "opslag van vuurwerkcategorie F1F2F3T1T2",
+    "term": "opslag van vuurwerkcategorie F1F2F3T1T2",
+    "definitie": "Opslaan van van vuurwerk van categorie F1, F2, F3, of pyrotechnische artikelen voor theatergebruik van categorie T1 of T2 met vergunningplicht.",
+    "toelichtingen": [
+      "Het opslaan van vuurwerk, conform Bkl bijlage VIII onder B. "
+    ],
+    "codes": [
+      "OpslagVuurwerkF1F2F3T1T2"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVIII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagvuurwerkf1f2f3t1t2",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf1f2f3t1t2_geenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "opslag van vuurwerkcategorie F1F2F3T1T2 zonder vergunningplicht",
+    "term": "opslag van vuurwerkcategorie F1F2F3T1T2 zonder vergunningplicht",
+    "definitie": "Opslaan van van vuurwerk van categorie F1, F2, F3, of pyrotechnische artikelen voor theatergebruik van categorie T1 of T2 in een hoeveelheid van ten hoogste 10.000 kg en zonder vergunningplicht.",
+    "toelichtingen": [
+      "Het opslaan van vuurwerk, conform artikel 3.30 Bal."
+    ],
+    "codes": [
+      "OpslagVuurwerkF1F2F3T1T2_GeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#Hoofdstuk5_Afdeling5.1_Paragraaf5.1.2_Sub-paragraaf5.1.2.4_Artikel5.20"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagvuurwerkf1f2f3t1t2_geenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opslagvuurwerkf4",
+    "@type": "skos:Concept",
+    "naam": "opslag van vuurwerk F4",
+    "term": "opslag van vuurwerk F4",
+    "definitie": "Opslaan van categorie F4 vuurwerk.",
+    "toelichtingen": [
+      "Het opslaan van categorie F4 vuurwerk conform Bkl bijlage VIII onder A."
+    ],
+    "codes": [
+      "OpslagVuurwerkF4"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opslagvuurwerkf4",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opstellenvoertuigen",
+    "@type": "skos:Concept",
+    "naam": "opstellen voertuigen",
+    "term": "opstellen voertuigen",
+    "definitie": "Opstellen van voertuigen, opleggers of aanhangers met gevaarlijke stoffen.",
+    "toelichtingen": [
+      "Het opstellen van voertuigen met gevaarlijke stoffen als lading, conform Bkl bijlage VII onder A onder 12."
+    ],
+    "codes": [
+      "OpstellenVoertuigen"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opstellenvoertuigen",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opstellenvoertuigen_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "opstellen voertuigen met vergunningplicht",
+    "term": "opstellen voertuigen met vergunningplicht",
+    "definitie": "Het opstellen van voertuigen, opleggers of aanhangers met gevaarlijke stoffen. Het betreft hier de vergunningplichtige activiteit uit Bijlage VII-E.8a van het Bkl voor het opstellen van meer dan 3 voertuigen of voor het opstellen langer dan 24 uur.",
+    "toelichtingen": [
+      "Het opstellen van voertuigen met gevaarlijke stoffen als lading, conform Bkl bijlage VII onder E onder 8a."
+    ],
+    "codes": [
+      "OpstellenVoertuigen_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opstellenvoertuigen_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/opstelplaatsvoertuig",
+    "@type": "skos:Concept",
+    "naam": "opstelplaats voor voertuigen",
+    "term": "opstelplaats voor voertuigen",
+    "definitie": "Opstelplaats voor voertuigen met gevaarlijke stoffen.",
+    "codes": [
+      "OpstelplaatsVoertuig"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/opstelplaatsvoertuig",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/overigecontour",
+    "@type": "skos:Concept",
+    "naam": "overige contour",
+    "term": "overige contour",
+    "definitie": "Ruimtelijke representatie van een contour die een veiligheidsafstand weergeeft.",
+    "codes": [
+      "OverigeContour"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/overigecontour",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/prcontour",
+    "@type": "skos:Concept",
+    "naam": "plaatsgebonden risico contour",
+    "term": "plaatsgebonden risico contour",
+    "definitie": "Ruimtelijke representatie van het Plaatsgebonden risico.",
+    "toelichtingen": [
+      "Plaatsgebonden risico is de de kans op het overlijden van een onbeschermd en continu aanwezig persoon buiten de begrenzing van de locatie waar een activiteit wordt verricht als rechtstreeks gevolg van een ongewoon voorval veroorzaakt door die activiteit."
+    ],
+    "codes": [
+      "PRContour"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/prcontour",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/evcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour",
+    "@type": "skos:Concept",
+    "naam": "referentie externe veiligheidscontour",
+    "term": "referentie externe veiligheidscontour",
+    "definitie": "Referentiegegevens voor de ligging van de EVContour.",
+    "toelichtingen": [
+      "Punt, lijn of vlak vanaf waar de externe veiligheidscontour getekend wordt op basis van de relevante afstand. Aanvullend kunnen extra referentiegegevens opgenomen zijn die de veiligheidscontour medebepalen."
+    ],
+    "codes": [
+      "ReferentieEVContour"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/referentieevcontour",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isBrederDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/aftappuntopslagtank",
+      "http://definities.geostandaarden.nl/imev/id/begrip/bewaarplaats",
+      "http://definities.geostandaarden.nl/imev/id/begrip/bewerkingsruimte",
+      "http://definities.geostandaarden.nl/imev/id/begrip/bufferbewaarplaats",
+      "http://definities.geostandaarden.nl/imev/id/begrip/buisleidingreferentie",
+      "http://definities.geostandaarden.nl/imev/id/begrip/leiding",
+      "http://definities.geostandaarden.nl/imev/id/begrip/opslagreferentie",
+      "http://definities.geostandaarden.nl/imev/id/begrip/samengesteldereferentie",
+      "http://definities.geostandaarden.nl/imev/id/begrip/sevesoreferentie",
+      "http://definities.geostandaarden.nl/imev/id/begrip/spoorvervoer",
+      "http://definities.geostandaarden.nl/imev/id/begrip/tankzuil",
+      "http://definities.geostandaarden.nl/imev/id/begrip/vulpunt",
+      "http://definities.geostandaarden.nl/imev/id/begrip/watervervoer",
+      "http://definities.geostandaarden.nl/imev/id/begrip/wegvervoer",
+      "http://definities.geostandaarden.nl/imev/id/begrip/windturbine"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/samengesteldereferentie",
+    "@type": "skos:Concept",
+    "naam": "samengestelde referentie",
+    "term": "samengestelde referentie",
+    "definitie": "Referentie die gebruikt kan worden als een EVContour betrekking heeft op meerdere referenties.",
+    "toelichtingen": [
+      "Wordt gebruikt als een EVContour gebaseerd is op meerdere ReferentieEVContouren en deze niet individueel zijn opgenomen. Tevens van toepassing als er wel een EVContour is maar niet de exacte referenties waar deze op gebaseerd is. De SamengesteldeReferentie vervangt dan de exacte referentiegegevens."
+    ],
+    "codes": [
+      "SamengesteldeReferentie"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/samengesteldereferentie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/sevesoinrichting",
+    "@type": "skos:Concept",
+    "naam": "sevesoinrichting",
+    "term": "sevesoinrichting",
+    "definitie": "Een beheerde locatie waar gevaarlijke stoffen aanwezig zijn in één of meer Seveso-installlaties als bedoeld in bijlage I, van het Bal.",
+    "toelichtingen": [
+      "Een Seveso-inrichting bestaat volgens Bijlage I bij het Besluit activiteiten leefomgeving uit één of meer Seveso-installaties die zich op dezelfde locatie bevinden, inclusief de infrastructuur en activiteiten. Bij Seveso-installaties gaat het om technische eenheden waar een gevaarlijke stof als bedoeld in artikel 3, tiende lid, van de Seveso-richtlijn wordt gemaakt, gebruikt, verwerkt of opgeslagen, met de voorzieningen, apparaten en hulpmiddelen die nodig zijn voor de werking daarvan."
+    ],
+    "codes": [
+      "SevesoInrichting"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041330#Hoofdstuk3_Afdeling3.2_Paragraaf3.2.4_Artikel3.51"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/sevesoinrichting",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/sevesoreferentie",
+    "@type": "skos:Concept",
+    "naam": "seveso referentie",
+    "term": "seveso referentie",
+    "definitie": "Referentie voor de ligging van het EV-contour van een Seveso-inrichting.",
+    "codes": [
+      "SevesoReferentie"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/sevesoreferentie",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/spoorvervoer",
+    "@type": "skos:Concept",
+    "naam": "spoorvervoer",
+    "term": "spoorvervoer",
+    "definitie": "Spoortraject dat deel is van het basisnet waarover gevaarlijke stoffen worden vervoerd.",
+    "toelichtingen": [
+      "zie ook tabel II Regeling Basisnet"
+    ],
+    "codes": [
+      "SpoorVervoer"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/spoorvervoer",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tanken%25C2%25ADvoertuigen%25C2%25ADwerktuigen%25C2%25ADwaterstof_vaste%25C2%25ADafstand%25C2%25ADvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "het tanken van voertuigen of werktuigen met waterstof",
+    "term": "het tanken van voertuigen of werktuigen met waterstof",
+    "definitie": "Het tanken van voertuigen of werktuigen met waterstof.",
+    "toelichtingen": [
+      "Het tanken of het bieden van gelegenheid voor het tanken van voertuigen of werktuigen met waterstof, conform Bkl bijlage VII onder B onder 5."
+    ],
+    "codes": [
+      "Tanken­Voertuigen­Werktuigen­Waterstof_Vaste­Afstand­Vergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tanken%25C2%25ADvoertuigen%25C2%25ADwerktuigen%25C2%25ADwaterstof_vaste%25C2%25ADafstand%25C2%25ADvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankencng",
+    "@type": "skos:Concept",
+    "naam": "tanken CNG",
+    "term": "tanken CNG",
+    "definitie": "Tanken van Compressed Natural Gas, CNG.",
+    "toelichtingen": [
+      "Het tanken van voertuigen, vaartuigen of werktuigen met CNG conform Bkl bijlage VII onder A onder 2. "
+    ],
+    "codes": [
+      "TankenCNG"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankencng",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankengrootschaligvaartuig",
+    "@type": "skos:Concept",
+    "naam": "tanken van grootschalige vaartuigen",
+    "term": "tanken van grootschalige vaartuigen",
+    "definitie": "Grootschalig tanken van brandstoffen aan vaartuigen of drijvende werktuigen met brandstoffen.",
+    "toelichtingen": [
+      "Het grootschalig tanken van brandstoffen aan vaartuigen of drijvende werktuigen met brandstoffen, conform Bkl bijlage VII onder A onder 5."
+    ],
+    "codes": [
+      "TankenGrootschaligVaartuig"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankengrootschaligvaartuig",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankenkleinschaligvaartuig",
+    "@type": "skos:Concept",
+    "naam": "tanken van kleinschalig vaartuig",
+    "term": "tanken van kleinschalig vaartuig",
+    "definitie": "Kleinschalig tanken van brandstoffen voor vaartuigen of drijvende werktuigen met brandstoffen.",
+    "toelichtingen": [
+      "Kleinschalig tanken van brandstoffen vaartuigen of drijvende werktuigen met brandstoffen, conform Bkl bijlage VII onder A onder 4."
+    ],
+    "codes": [
+      "TankenKleinschaligVaartuig"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankenkleinschaligvaartuig",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankenlngvaartuigen_berekendeafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "tanken van vaartuig met LNG",
+    "term": "tanken van vaartuig met LNG",
+    "definitie": "Het tanken van vaartuigen of drijvende werktuigen met LNG, bedoeld in artikel 3.273, onder c, van het Besluit activiteiten leefomgeving.",
+    "toelichtingen": [
+      "Het tanken van vaartuigen of drijvende werktuigen met LNG, bedoeld in artikel 3.273, onder c, van het Besluit activiteiten leefomgeving."
+    ],
+    "codes": [
+      "TankenLNGVaartuigen_berekendeAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankenlngvaartuigen_berekendeafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankenlpg",
+    "@type": "skos:Concept",
+    "naam": "tanken van voertuigen met LPG",
+    "term": "tanken van voertuigen met LPG",
+    "definitie": "Tanken van LPG.",
+    "toelichtingen": [
+      "Het tanken van voertuigen of werktuigen met LPG, conform Bkl bijlage VII onder A onder 1a."
+    ],
+    "codes": [
+      "TankenLPG"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankenlpg",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankenstationwaterstofvoertuigen_vasteafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "het tanken van voertuigen of werktuigen met waterstof",
+    "term": "het tanken van voertuigen of werktuigen met waterstof",
+    "definitie": "Het tanken van voertuigen of werktuigen met waterstof.\n",
+    "toelichtingen": [
+      "Het tanken of het bieden van gelegenheid voor het tanken bij een tankstation, van voertuigen of werktuigen met waterstof, conform Bkl bijlage VII onder B onder 5."
+    ],
+    "codes": [
+      "TankstationWaterstofVoertuigen_VasteAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankenstationwaterstofvoertuigen_vasteafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankenvoertuigenenwerktuigenlng_teberekenenafstandvergunningsplicht",
+    "@type": "skos:Concept",
+    "naam": "Het tanken van voertuigen of werktuigen met LNG",
+    "term": "Het tanken van voertuigen of werktuigen met LNG",
+    "definitie": "Het tanken van voertuigen of werktuigen met LNG.",
+    "toelichtingen": [
+      "Het tanken van voertuigen of werktuigen met LNG, conform artikel 3.286 lid 1 onder e."
+    ],
+    "codes": [
+      "TankenVoertuigenEnWerktuigenLNG_TeberekenenAfstandVergunningsplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankenvoertuigenenwerktuigenlng_teberekenenafstandvergunningsplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankstationlngvoertuigen_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "het tanken van voertuigen of werktuigen met LNG",
+    "term": "het tanken van voertuigen of werktuigen met LNG",
+    "definitie": "Het tanken of bieden van gelegenheid tot het tanken van voertuigen of werktuigen met LNG.",
+    "toelichtingen": [
+      "Het tanken of bieden van gelegenheid tot het tanken bij een tankstation, van voertuigen met LNG, conform Bkl bijlage VII onder E onder 10."
+    ],
+    "codes": [
+      "TankstationLNGVoertuigen_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankstationlngvoertuigen_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/tankzuil",
+    "@type": "skos:Concept",
+    "naam": "tankzuil",
+    "term": "tankzuil",
+    "definitie": "Referentiegegevens voor een tankzuil, een toestel met vulpistool of vulpistolen bestemd voor het tanken van vloeibare en/of gasvormige brandstoffen.",
+    "codes": [
+      "Tankzuil"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/tankzuil",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/vulpunt",
+    "@type": "skos:Concept",
+    "naam": "vulpunt",
+    "term": "vulpunt",
+    "definitie": "Referentiegegevens van het vulpunt.",
+    "codes": [
+      "Vulpunt"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/vulpunt",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/watervervoer",
+    "@type": "skos:Concept",
+    "naam": "watervervoer",
+    "term": "watervervoer",
+    "definitie": "Deel van het basisnet waarover gevaarlijke stoffen over het water worden vervoerd.",
+    "toelichtingen": [
+      "Binnenvaartroutes of zeevaartroute zijn opgedeeld in Corridors (en onderliggende vaarwegvakken) zoals aangegeven in tabel III Regeling basisnet"
+    ],
+    "codes": [
+      "WaterVervoer"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/watervervoer",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/wegen",
+    "@type": "skos:Concept",
+    "naam": "wegen",
+    "term": "wegen",
+    "definitie": "Geheel van locaties voor het vervoer van gevaarlijke stoffen over de weg.",
+    "codes": [
+      "Wegen"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/wegen",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/locatieevactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/wegennietbasisnet",
+    "@type": "skos:Concept",
+    "naam": "wegen niet zijnde basisnet",
+    "term": "wegen niet zijnde basisnet",
+    "definitie": "Wegen die niet behoren tot het basisnet.",
+    "codes": [
+      "WegenNietBasisnet"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/wegennietbasisnet",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/evactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/wegvervoer",
+    "@type": "skos:Concept",
+    "naam": "wegvervoer",
+    "term": "wegvervoer",
+    "definitie": "Wegvak dat deel is van het basisnet waarover gevaarlijke stoffen worden vervoerd.",
+    "toelichtingen": [
+      "wegvak is een gedeelte van een weg als bedoeld in art.2 lid 2 Rbn, zie verder tabel I Rbn voor aangewezen wegvakken"
+    ],
+    "codes": [
+      "WegVervoer"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/wegvervoer",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/windturbine",
+    "@type": "skos:Concept",
+    "naam": "windturbine",
+    "term": "windturbine",
+    "definitie": "Referentiegegevens voor een windturbine.",
+    "codes": [
+      "Windturbine"
+    ],
+    "bronnen": [
+      "https://docs.geostandaarden.nl/imev/imev/"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/windturbine",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/referentieevcontour"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/windturbine_teberekenenafstandgeenvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "windturbine met te berekenen afstand zonder vergunningplicht",
+    "term": "windturbine met te berekenen afstand zonder vergunningplicht",
+    "definitie": "Vergunningvrije windturbine, als bedoeld in bijlage VII, onderdeel D 1, van het Bkl.",
+    "codes": [
+      "Windturbine_TeBerekenenAfstandGeenVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/windturbine_teberekenenafstandgeenvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  },
+  {
+    "uri": "http://definities.geostandaarden.nl/imev/id/begrip/windturbine_teberekenenafstandvergunningplicht",
+    "@type": "skos:Concept",
+    "naam": "vergunningplichtige windturbine te berekenen afstand",
+    "term": "vergunningplichtige windturbine te berekenen afstand",
+    "definitie": "Windturbine, als bedoeld in bijlage VII van het Bkl, onderdeel E 1.",
+    "codes": [
+      "Windturbine_TeBerekenenAfstandVergunningplicht"
+    ],
+    "bronnen": [
+      "https://wetten.overheid.nl/BWBR0041313/#BijlageVII"
+    ],
+    "metadata": {
+      "uri": "http://definities.geostandaarden.nl/imev/doc/20261020000000/begrip/windturbine_teberekenenafstandvergunningplicht",
+      "startdatumGeldigheid": "2026-10-20"
+    },
+    "isEngerDan": [
+      "http://definities.geostandaarden.nl/imev/id/begrip/bklactiviteit"
+    ],
+    "domein": "http://definities.geostandaarden.nl/imev/id/begrippenkader/IMEV"
+  }
+]
